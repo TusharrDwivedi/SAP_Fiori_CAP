@@ -1,0 +1,48 @@
+<mvc:View controllerName="project1.controller.dashboard"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Page id="dashboard">
+        <Toolbar id="_IDGenToolbar1">
+            <Button id="_IDGenButton11" icon="sap-icon://menu2" type="Transparent" />
+            <ToolbarSpacer id="_IDGenToolbarSpacer111" />
+            <Text id="_IDGenText111" text="Login Page" />
+            <ToolbarSpacer id="_IDGenToolbarSpacer11" />
+
+            
+            <MenuButton
+                id="userMenuButton"
+                text="Hi! {oUserModel>/username}"
+                type="Transparent"
+                icon="sap-icon://employee">
+                <menu>
+                    <Menu id="_IDGenMenu">
+                        <MenuItem id="_IDGenMenuItem1" text="Profile View" press="onProfileView" />
+                        <MenuItem id="_IDGenMenuItem2" text="feedback" press="onFeedback" />
+                        <MenuItem id="_IDGenMenuItem3" text="Logout" press="onLogout" />
+                    </Menu>
+                </menu>
+            </MenuButton>
+        </Toolbar>
+
+        <List id="_IDGenList" items="{/Products}">
+            <StandardListItem id="_IDGenStandardListItem1" type="Active" title="{ProductName}" />
+        </List>
+
+        <footer>
+            <Bar id="_IDGenBar12">
+                <contentLeft>
+                    <Text id="_IDGenText12" text="Developed by @ Tushar Dhar Dwivedi" />
+                </contentLeft>
+                <contentMiddle>
+                    <Text id="_IDGenText22" text="All Copyright Reserved" />
+                </contentMiddle>
+                <contentRight>
+                    <Button id="logoutButton" text="Logout" type="Emphasized" press="onLogout" />
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

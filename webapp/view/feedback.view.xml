@@ -1,0 +1,22 @@
+<mvc:View
+  controllerName="project1.controller.feedback"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+
+  <Page id="_IDGenPage" title="Feedback">
+    <content>
+      <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+        <Label id="_IDGenLabel2" text="Name" />
+        <Input id="nameInput"  placeholder="Enter your name" />
+
+        <Label id="_IDGenLabel3" text="Email" />
+        <Input id="emailInput" placeholder="Enter your email" type="Email" />
+
+        <Label id="_IDGenLabel4" text="Message" />
+        <TextArea id="messageInput" rows="5" placeholder="Write your feedback..." />
+
+        <Button id="_IDGenButton4" text="Submit" type="Emphasized" press="onSubmitFeedback" />
+      </VBox>
+    </content>
+  </Page>
+</mvc:View>

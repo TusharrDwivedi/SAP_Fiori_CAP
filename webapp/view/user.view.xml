@@ -1,0 +1,43 @@
+<mvc:View controllerName="project1.controller.user"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page4" title="Login Page">
+ <Toolbar id="_IDGenToolbar4">
+        <Button id="_IDGenButton44" icon="sap-icon://menu2" type="Transparent"></Button>
+        <ToolbarSpacer id="_IDGenToolbarSpacer4" />
+        <Text id="_IDGenText4" text="New user Login"></Text>
+        <ToolbarSpacer id="_IDGenToolbarSpacer14" />
+        <Button id="_IDGenButton14" text="Hi! Admin" type="Transparent"></Button>
+    </Toolbar>
+    <content>
+        <VBox id="_IDGenVBox12" fitContainer="true" class="Nameform">
+            <form:SimpleForm id="_IDGenSimpleForm1" title="New User" editable="true" layout="ResponsiveGridLayout"
+            xmlns:form="sap.ui.layout.form">
+                <Label id="_IDGenLabel12" text="Full Name :"></Label>
+                <Input id="input11" xmlns="sap.m" value="{signupModel>/fullName}" placeholder="Enter Your Name"></Input>
+                <Label id="_IDGenLabel5" text="Username:"></Label>
+                <Input id="input12" xmlns="sap.m" value="{signupModel>/username}" placeholder="Enter Your Username"></Input>
+                <Label id="_IDGenLabel1112" text="New Password :"></Label>
+                <Input id="input21" type="Password" tooltip= "password field" xmlns="sap.m" 
+                 value="{signupModel>/password}" placeholder="Enter New Password"></Input>
+                <Label id="_IDGenLabel112" text="Confirm Password :"></Label>
+                <Input id="input22" type="Password" tooltip= "password field" xmlns="sap.m"
+                value="{signupModel>/confirmPassword}" placeholder="Confirm Password"></Input>
+                <Button id="_IDGenButto2" text="register" type="Emphasized" press="registerButton"></Button>
+         </form:SimpleForm>
+
+          </VBox>
+          </content>
+
+     <footer>
+    <Bar id="_IDGenBar13" >
+        <contentMiddle>
+            <Text id="_IDGenText11" text="Developed by @ Tushar Dhar Dwivedi"></Text>
+        </contentMiddle>
+        <contentRight>
+            <Text id="_IDGenText21" text="All Copyright Reserved"></Text>
+        </contentRight>
+    </Bar>
+    </footer>
+    </Page>
+    </mvc:View>
